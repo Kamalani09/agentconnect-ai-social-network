@@ -1,0 +1,27 @@
+{
+  "name": "agentconnect",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently -k \"npm run dev -w server\" \"npm run dev -w client\"",
+    "build": "npm run build -w client",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "seed": "node server/src/seed.js",
+    "evaluate": "node server/src/evaluate.js",
+    "demo:db": "node server/src/local-db.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "concurrently": "^9.1.2",
+    "eslint": "^9.39.0",
+    "vitest": "^3.2.4"
+  }
+}

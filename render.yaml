@@ -1,0 +1,35 @@
+services:
+  - type: web
+    name: agentconnect-api
+    runtime: node
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm start -w server
+    healthCheckPath: /api/ready
+    envVars:
+      - key: NODE_VERSION
+        value: 22.20.0
+      - key: JWT_SECRET
+        generateValue: true
+      - key: MONGODB_URI
+        sync: false
+      - key: CLIENT_URL
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GROQ_MODEL
+        value: openai/gpt-oss-20b
+      - key: NODE_ENV
+        value: production
+      - key: EMBEDDING_MODE
+        value: concept
+      - key: AI_MODE
+        value: live
+      - key: DEMO_ENABLED
+        value: "true"
+      - key: MONGOMS_DISABLE_POSTINSTALL
+        value: "1"
+      - key: ONNXRUNTIME_NODE_INSTALL
+        value: skip
+      - key: TRUST_PROXY
+        value: "1"

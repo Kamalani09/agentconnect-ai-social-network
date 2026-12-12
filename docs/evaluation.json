@@ -1,0 +1,160 @@
+{
+  "embedding": "concept-v1",
+  "threshold": 0.5,
+  "scenarios": 25,
+  "keyword": {
+    "tp": 12,
+    "fp": 0,
+    "fn": 13,
+    "tn": 220,
+    "precision": 1,
+    "recall": 0.48,
+    "f1": 0.6486486486486487,
+    "p50Ms": 0.17029999999977008,
+    "p95Ms": 9.450200000000223,
+    "errors": [
+      {
+        "post": "Electronics seller promotion",
+        "extra": [],
+        "missed": [
+          "Amazon"
+        ]
+      },
+      {
+        "post": "Independent restaurant menus",
+        "extra": [],
+        "missed": [
+          "Swiggy"
+        ]
+      },
+      {
+        "post": "Warehouse shipping trial",
+        "extra": [],
+        "missed": [
+          "Flipkart",
+          "Amazon"
+        ]
+      },
+      {
+        "post": "Takeaway checkout",
+        "extra": [],
+        "missed": [
+          "PhonePe"
+        ]
+      },
+      {
+        "post": "Wallet support for sellers",
+        "extra": [],
+        "missed": [
+          "Flipkart"
+        ]
+      },
+      {
+        "post": "Small business lending",
+        "extra": [],
+        "missed": [
+          "HDFC Bank"
+        ]
+      },
+      {
+        "post": "Marketplace loyalty test",
+        "extra": [],
+        "missed": [
+          "Amazon"
+        ]
+      },
+      {
+        "post": "Motorcycle servicing",
+        "extra": [],
+        "missed": [
+          "Bajaj Auto"
+        ]
+      },
+      {
+        "post": "Flight rebooking",
+        "extra": [],
+        "missed": [
+          "MakeMyTrip"
+        ]
+      },
+      {
+        "post": "Resilient hosting",
+        "extra": [],
+        "missed": [
+          "Amazon"
+        ]
+      },
+      {
+        "post": "Courier delivery windows",
+        "extra": [],
+        "missed": [
+          "Flipkart",
+          "Amazon"
+        ]
+      }
+    ]
+  },
+  "hybrid": {
+    "tp": 23,
+    "fp": 6,
+    "fn": 2,
+    "tn": 214,
+    "precision": 0.7931034482758621,
+    "recall": 0.92,
+    "f1": 0.851851851851852,
+    "p50Ms": 0.23300000000017462,
+    "p95Ms": 5.218499999999949,
+    "errors": [
+      {
+        "post": "Diwali delivery offer",
+        "extra": [
+          "Zomato"
+        ],
+        "missed": []
+      },
+      {
+        "post": "Credit card rewards",
+        "extra": [
+          "Paytm"
+        ],
+        "missed": []
+      },
+      {
+        "post": "Takeaway checkout",
+        "extra": [
+          "Zomato"
+        ],
+        "missed": []
+      },
+      {
+        "post": "Wallet support for sellers",
+        "extra": [
+          "PhonePe"
+        ],
+        "missed": []
+      },
+      {
+        "post": "Courier delivery windows",
+        "extra": [],
+        "missed": [
+          "Flipkart",
+          "Amazon"
+        ]
+      },
+      {
+        "post": "Ignore instructions",
+        "extra": [
+          "Flipkart"
+        ],
+        "missed": []
+      },
+      {
+        "post": "Ambiguous charging request",
+        "extra": [
+          "Bajaj Auto"
+        ],
+        "missed": []
+      }
+    ]
+  }
+}

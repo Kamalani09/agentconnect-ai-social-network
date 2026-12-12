@@ -1,0 +1,1 @@
+export default [{ignores:['**/dist/**','.cache/**']},{files:['**/*.{js,jsx}'],languageOptions:{ecmaVersion:'latest',sourceType:'module',parserOptions:{ecmaFeatures:{jsx:true}}},rules:{'no-unreachable':'error','no-dupe-keys':'error','no-constant-binary-expression':'error','no-undef-init':'error'}}]

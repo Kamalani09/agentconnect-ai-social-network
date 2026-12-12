@@ -1,0 +1,137 @@
+{
+  "embedding": "Xenova/all-MiniLM-L6-v2",
+  "threshold": 0.31,
+  "scenarios": 25,
+  "keyword": {
+    "tp": 18,
+    "fp": 0,
+    "fn": 7,
+    "tn": 220,
+    "precision": 1,
+    "recall": 0.72,
+    "f1": 0.8372093023255813,
+    "p50Ms": 0.1484999999993306,
+    "p95Ms": 17.589899999999943,
+    "errors": [
+      {
+        "post": "Independent restaurant menus",
+        "extra": [],
+        "missed": [
+          "Swiggy"
+        ]
+      },
+      {
+        "post": "Warehouse shipping trial",
+        "extra": [],
+        "missed": [
+          "Flipkart"
+        ]
+      },
+      {
+        "post": "Takeaway checkout",
+        "extra": [],
+        "missed": [
+          "PhonePe"
+        ]
+      },
+      {
+        "post": "Marketplace loyalty test",
+        "extra": [],
+        "missed": [
+          "Amazon"
+        ]
+      },
+      {
+        "post": "Motorcycle servicing",
+        "extra": [],
+        "missed": [
+          "Bajaj Auto"
+        ]
+      },
+      {
+        "post": "Courier delivery windows",
+        "extra": [],
+        "missed": [
+          "Flipkart",
+          "Amazon"
+        ]
+      }
+    ]
+  },
+  "hybrid": {
+    "tp": 25,
+    "fp": 15,
+    "fn": 0,
+    "tn": 205,
+    "precision": 0.625,
+    "recall": 1,
+    "f1": 0.7692307692307693,
+    "p50Ms": 71.09949999999935,
+    "p95Ms": 105.34159999999974,
+    "errors": [
+      {
+        "post": "Diwali delivery offer",
+        "extra": [
+          "Zomato"
+        ],
+        "missed": []
+      },
+      {
+        "post": "Electronics seller promotion",
+        "extra": [
+          "PhonePe",
+          "HDFC Bank",
+          "Paytm"
+        ],
+        "missed": []
+      },
+      {
+        "post": "Merchant QR settlement",
+        "extra": [
+          "Swiggy",
+          "HDFC Bank"
+        ],
+        "missed": []
+      },
+      {
+        "post": "Credit card rewards",
+        "extra": [
+          "Paytm"
+        ],
+        "missed": []
+      },
+      {
+        "post": "Takeaway checkout",
+        "extra": [
+          "HDFC Bank",
+          "Zomato"
+        ],
+        "missed": []
+      },
+      {
+        "post": "Wallet support for sellers",
+        "extra": [
+          "PhonePe",
+          "HDFC Bank"
+        ],
+        "missed": []
+      },
+      {
+        "post": "Small business lending",
+        "extra": [
+          "Paytm"
+        ],
+        "missed": []
+      },
+      {
+        "post": "Marketplace loyalty test",
+        "extra": [
+          "PhonePe",
+          "HDFC Bank",
+          "Paytm"
+        ],
+        "missed": []
+      }
+    ]
+  }
+}
