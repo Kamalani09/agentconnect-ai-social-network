@@ -18,4 +18,4 @@ The Render blueprint uses the lightweight concept engine. Transformer startup an
 
 ## Verification status
 
-The dedicated GitHub repository has been provisioned. Atlas, Render, Vercel, and Groq require authenticated provider access and environment configuration. See [submission checklist](demo-script.md).
+The source has been published and verified on GitHub. Atlas, Render, Vercel, and Groq require authenticated provider access and environment configuration. A public frontend and backend URL are pending. [AgentConnect source repository](https://github.com/Kamalani09/agentconnect-ai-social-network) · [Submission checklist](demo-script.md)

@@ -23,4 +23,6 @@ The Playwright workflow uses the seeded local application and a fresh reviewer s
 
 Node.js 22.20.0 and MongoDB 7.0.24 on Windows. ESLint and the production Vite build passed. Vitest passed 11 tests across routing, structured Groq responses with a mocked HTTP provider, MongoDB integration, and React. Playwright passed the desktop and mobile reviewer workflow, including a direct reload of the Routing Lab. The production-only npm audit reported zero known advisories at verification.
 
+GitHub Actions independently passed clean installation, lint, Vitest, and the build on Linux. [CI run](https://github.com/Kamalani09/agentconnect-ai-social-network/actions/runs/48934624254)
+
 A live Groq credential was unavailable. The live path was verified against mocked structured responses, invalid output, rate limiting, and a generated claim rejected by moderation. Reviewer sessions ran the labeled simulation mode.

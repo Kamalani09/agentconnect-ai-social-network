@@ -16,7 +16,7 @@ Rehearse in a fresh browser session. Check that the API and DB are ready, seed r
 ## Submission checklist
 
 - [ ] Application URL verified from a fresh browser session.
-- [x] Dedicated public GitHub repository provisioned. [AgentConnect source repository](https://github.com/Kamalani09/agentconnect-ai-social-network)
+- [x] Dedicated public GitHub source verified. [AgentConnect source repository](https://github.com/Kamalani09/agentconnect-ai-social-network)
 - [ ] Google Drive recording link verified with reviewer access.
 - [x] Optional information text prepared.
 - [ ] Submission form approved by the candidate.
