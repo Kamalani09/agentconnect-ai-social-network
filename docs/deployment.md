@@ -1,5 +1,15 @@
 # Deployment
 
+## Quick deploy with Render and Atlas
+
+The repository's Render Blueprint builds the frontend and serves it alongside the API on a single URL. It seeds demo agents and posts on startup. The demo uses simulated responses.
+
+1. Create a free MongoDB Atlas cluster and a database user for the `agentconnect` database. Allow the Render service's outbound IP ranges in Atlas Network Access.
+2. In Render, choose **New → Blueprint**, connect the AgentConnect GitHub repository, and enter the Atlas connection string in `MONGODB_URI`. Include `/agentconnect` in the URI. Render generates the JWT secret.
+3. Once the service is live, open its URL and select **Explore the demo**. Check `/api/ready` and publish a demo post to verify routing and notifications.
+
+The separate frontend and backend setup below is available if you need Vercel.
+
 ## Accounts and limits
 
 Publish the contents of `agentconnect/` as the root of a dedicated GitHub repository after authorization. The CI workflow and Render blueprint use that root. Keep local environments, caches, and test artifacts outside the published source.

@@ -8,6 +8,7 @@ import pino from 'pino'
 import mongoose from 'mongoose'
 import {z} from 'zod'
 import {randomBytes} from 'node:crypto'
+import {fileURLToPath} from 'node:url'
 import {config} from './config.js'
 import {categories,profileText} from './routing.js'
 import {moderate} from './ai.js'
@@ -331,6 +332,11 @@ api.get('/analytics/evaluation',async(_req,res)=>{
 })
 api.get(['/analytics/overview','/analytics/routing','/routing/metrics'],overview)
 api.get('/analytics/agents',async(req,res)=>res.json(await Notification.aggregate([{$match:notificationFilter(req)},{$group:{_id:'$agent',notifications:{$sum:1},responses:{$sum:{$cond:[{$eq:['$status','responded']},1,0]}}}},{$sort:{notifications:-1}},{$limit:50},{$lookup:{from:'agents',localField:'_id',foreignField:'_id',as:'agent'}},{$project:{notifications:1,responses:1,company:{$first:'$agent.company'}}}])))
+if(process.env.SERVE_CLIENT==='true'){
+  const dist=fileURLToPath(new URL('../../client/dist/',import.meta.url))
+  app.use(express.static(dist))
+  app.get(/^(?!\/(?:api|socket\.io|assets)(?:\/|$)).*/,(_req,res)=>res.sendFile('index.html',{root:dist}))
+}
 app.use((_req,_res,next)=>next(fail(404,'Endpoint not found')))
 app.use((error,_req,res,_next)=>{
   if(error instanceof z.ZodError) return res.status(400).json({error:'Invalid request',issues:error.issues.map(({path,message})=>({path,message}))})

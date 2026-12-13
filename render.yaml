@@ -3,8 +3,8 @@ services:
     name: agentconnect-api
     runtime: node
     plan: free
-    buildCommand: npm ci
-    startCommand: npm start -w server
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm run seed && npm start -w server
     healthCheckPath: /api/ready
     envVars:
       - key: NODE_VERSION
@@ -13,10 +13,12 @@ services:
         generateValue: true
       - key: MONGODB_URI
         sync: false
-      - key: CLIENT_URL
-        sync: false
-      - key: GROQ_API_KEY
-        sync: false
+      - key: SERVE_CLIENT
+        value: "true"
+      - key: VITE_API_URL
+        value: /api
+      - key: VITE_SOCKET_URL
+        value: /
       - key: GROQ_MODEL
         value: openai/gpt-oss-20b
       - key: NODE_ENV
@@ -24,7 +26,7 @@ services:
       - key: EMBEDDING_MODE
         value: concept
       - key: AI_MODE
-        value: live
+        value: simulation
       - key: DEMO_ENABLED
         value: "true"
       - key: MONGOMS_DISABLE_POSTINSTALL
